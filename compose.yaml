@@ -1,0 +1,12 @@
+services:
+  api:
+    build: .
+    ports:
+      - '127.0.0.1:8001:8001'
+    environment:
+      OLLAMA_URL: http://host.docker.internal:11434
+      SIGNALOPS_STATE_DIR: /state
+    volumes:
+      - signalops-state:/state
+volumes:
+  signalops-state:

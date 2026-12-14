@@ -1,0 +1,57 @@
+[
+  {
+    "id": "KB-01",
+    "keywords": [
+      "internet",
+      "modem",
+      "broadband",
+      "connectivity"
+    ],
+    "procedure": "Check modem indicators and provider outage information; collect evidence before escalation.",
+    "category": "internet"
+  },
+  {
+    "id": "KB-02",
+    "keywords": [
+      "mobile",
+      "sim",
+      "registration",
+      "coverage"
+    ],
+    "procedure": "Check coverage, SIM registration and service availability using approved tools.",
+    "category": "mobile"
+  },
+  {
+    "id": "KB-03",
+    "keywords": [
+      "latency",
+      "slow",
+      "packet",
+      "routing"
+    ],
+    "procedure": "Collect latency and packet-loss measurements; investigate congestion or routing with approved tools.",
+    "category": "latency"
+  },
+  {
+    "id": "KB-04",
+    "keywords": [
+      "login",
+      "authentication",
+      "app"
+    ],
+    "procedure": "Inspect authentication logs without collecting passwords; escalate persistent failures.",
+    "category": "authentication"
+  },
+  {
+    "id": "KB-05",
+    "category": "satellite",
+    "keywords": [
+      "satellite",
+      "receiver",
+      "dish",
+      "signal",
+      "weather"
+    ],
+    "procedure": "Check receiver signal indicators and service availability; collect evidence and escalate without adjusting outdoor equipment."
+  }
+]
